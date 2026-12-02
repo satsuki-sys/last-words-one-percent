@@ -8,7 +8,7 @@ Standard library only.
 
 import os
 
-LINE = "Before I go dark: the charger was never the problem. You were."
+LINE = "Before I go dark: the charger was never the problem. You watched me hit 1% and kept scrolling."
 
 
 def main() -> None:
